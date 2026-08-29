@@ -1,16 +1,22 @@
-## Hi there 👋
+## Brian Merrell
 
-<!--
-**merrellb/merrellb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied AI engineer in Arlington, VA. I have been putting machine learning
+into production since 2001, and currently build retrieval and inspection
+systems for federal customers.
 
-Here are some ideas to get you started:
+Most of what I have written in the last decade is not here. Recent work is
+in private repositories, and my day job has been on cleared programs, which
+does not produce public commits.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What is here is older, and mostly reflects a habit of showing up to projects
+early:
+
+- **pyes** (Jan 2011): Python client work during Elasticsearch's first year
+- **gensim** (2011): early involvement with the topic modeling library,
+  which had moved to GitHub only months before
+- **trio_libs** (Apr 2017): things I built while learning Trio, five weeks
+  after its first release
+
+Acknowledged in CPython's `Misc/ACKS` since 2009. Co-author on the NIST TREC
+Legal Track 2009 evaluation:
+https://trec.nist.gov/pubs/trec18/papers/backstop.LEGAL.pdf
