@@ -12,11 +12,14 @@ What is here is older, and mostly reflects a habit of showing up to projects
 early:
 
 - **pyes** (Jan 2011): Python client work during Elasticsearch's first year
-- **gensim** (2011): early involvement with the topic modeling library,
-  which had moved to GitHub only months before
 - **trio_libs** (Apr 2017): things I built while learning Trio, five weeks
   after its first release
 
-Acknowledged in CPython's `Misc/ACKS` since 2009. Co-author on the NIST TREC
-Legal Track 2009 evaluation:
+Some of it happened off GitHub. I started working with Radim Řehůřek on
+**gensim** in June 2010, when it was at version 0.5 and not yet on GitHub,
+stress-testing its streaming LSI and pushing on the design. One suggestion
+shipped as `utils.FakeDict`.
+
+Acknowledged in CPython's `Misc/ACKS` since 2009, for a multiprocessing fix.
+Co-author on the NIST TREC Legal Track 2009 evaluation:
 https://trec.nist.gov/pubs/trec18/papers/backstop.LEGAL.pdf
