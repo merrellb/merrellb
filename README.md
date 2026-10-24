@@ -20,6 +20,20 @@ Some of it happened off GitHub. I started working with Radim Řehůřek on
 stress-testing its streaming LSI and pushing on the design. One suggestion
 shipped as `utils.FakeDict`.
 
+Upstream, in order:
+
+- **CPython:** [issue 4660](https://bugs.python.org/issue4660), a
+  multiprocessing race I diagnosed; the committed fix was the one I
+  proposed (2008 to 2009)
+- **Elasticsearch:** [8 issues](https://github.com/elastic/elasticsearch/issues?q=author%3Amerrellb),
+  starting with [#641](https://github.com/elastic/elasticsearch/issues/641)
+  (January 2011)
+- **pyes:** [15 merged pull requests](https://github.com/aparo/pyes/pulls?q=author%3Amerrellb+is%3Amerged)
+  (2011 to 2013)
+- **Trio:** [issues](https://github.com/python-trio/trio/issues?q=author%3Amerrellb)
+  from its first months and [#728](https://github.com/python-trio/trio/pull/728);
+  h11 [#46](https://github.com/python-hyper/h11/pull/46), a Trio server example
+
 Acknowledged in CPython's `Misc/ACKS` since 2009, for a multiprocessing fix.
 Co-author on the NIST TREC Legal Track 2009 evaluation:
 https://trec.nist.gov/pubs/trec18/papers/backstop.LEGAL.pdf
